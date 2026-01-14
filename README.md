@@ -1,200 +1,173 @@
-# Gestor de Tareas Inteligente -Tareo-Suite
+# Intelligent Task Manager -Tareo-Suite
 
-Es un sistema completo de gestión de tareas y proyectos desarrollado en Angular, diseñado para organizaciones que necesitan una herramienta poderosa y flexible para administrar su trabajo de manera eficiente.
+It's a complete task and project management system developed in Angular, designed for organizations that need a powerful and flexible tool to manage their work efficiently.
 
-## 🚀 Características Principales
+## 🚀 Main Features
 
-### Estructura Jerárquica Organizacional
-Tareo Suite utiliza una arquitectura organizacional de 5 niveles que permite una organización clara y escalable:
+### Organizational Hierarchy Structure
+Tareo Suite uses a 5-level organizational architecture that allows for clear and scalable organization:
 
 ```
-📋 Espacio de Trabajo (Workspace)
-  └── 🏢 Espacio (Space)
-      └── 📁 Carpeta (Folder)
-          └── 📝 Lista (List)
-              └── ✅ Tarea (Task)
+📋 Workspace
+
+└── 🏢 Space
+
+└── 📁 Folder
+
+└── 📝 List
+
+└── ✅ Task
 ```
 
-### Vistas Múltiples de Gestión
-- **📋 Vista de Lista**: Gestión tradicional de tareas con columnas por estado
-- **📅 Vista de Calendario**: Visualización temporal de tareas y deadlines
-- **📊 Vista Gantt**: Planificación y seguimiento de proyectos con dependencias
+### Multiple Management Views
+- **📋 List View**: Traditional task management with columns by status
+- **📅 Calendar View**: Temporal visualization of tasks and deadlines
+- **📊 Gantt View**: Planning and tracking of projects with dependencies
 
-### Gestión Avanzada de Tareas
-- ✅ **Estados personalizables**: Abierto, En progreso, Bloqueado, Completado
-- 🎯 **Prioridades**: Baja, Media, Alta
-- 👥 **Asignación de equipos**: Colaboración multi-usuario
-- 📝 **Comentarios y descripción detallada**
-- ⏱️ **Seguimiento de tiempo** con duración en horas
-- 🏷️ **Etiquetas y categorización**
-- 📈 **Progreso visual** con porcentajes
+### Advanced Task Management
+- ✅ **Statuses Customizable statuses: Open, In Progress, Locked, Completed
+- 🎯 **Priorities**: Low, Medium, High
+- 👥 **Team Assignment**: Multi-user collaboration
+- 📝 **Comments and detailed descriptions**
+- ⏱️ **Time tracking** with duration in hours
+- 🏷️ **Tags and categorization**
+- 📈 **Visual progress** with percentages
 
-### Colaboración y Equipos
-- 👥 **Gestión de equipos** y asignación de miembros
-- 🔐 **Sistema de autenticación** con JWT
-- 👤 **Perfiles de usuario** personalizados
-- 📧 **Bandeja de entrada** para notificaciones
+### Collaboration and Teams
+- 👥 **Team management** and member assignment
+- 🔐 **Authentication system** with JWT
+- 👤 **Custom user profiles**
+- 📧 **Inbox** for notifications
 
-## 🛠️ Tecnologías Utilizadas
+## 🛠️ Technologies Used
 
 - **Frontend**: Angular 16.2 + TypeScript
 - **UI/UX**: Angular Material + Bootstrap 5 + Bootstrap Icons
-- **Autenticación**: JWT (@auth0/angular-jwt)
-- **Internacionalización**: ngx-translate
-- **Calendario**: angular-calendar + date-fns
+- **Authentication**: JWT (@auth0/angular-jwt)
+- **Internationalization**: ngx-translate
+- **Calendar**: angular-calendar + date-fns
 - **Gantt**: @worktile/gantt
-- **Visuales**: html2canvas para capturas
-- **UUID**: Generación de identificadores únicos
+- **Visuals**: html2canvas for screenshots
+- **UUID**: Unique identifier generation
 
-## 📦 Instalación y Configuración
+## 📦 Installation and Configuration
 
-### Prerrequisitos
-- Node.js (versión 16 o superior)
-- npm o yarn
+### Prerequisites
+- Node.js (version 16 or higher)
+- npm or yarn
 - Angular CLI 16.2.16
 
-### Instalación
+### Installation
 ```bash
-# Clonar el repositorio
-git clone https://github.com/Jsebastian1309/workspaces.git
+# Clone the repository
+git clone https://github.com/JhSebastianDev/TareoSuite.git
 cd workspaces
 
-# Instalar dependencias
+# Install dependencies
 npm install
 
-# Iniciar servidor de desarrollo
+# Start the development server
 npm start
 ```
 
-La aplicación estará disponible en `http://localhost:4200/`
+The application will be available at `http://localhost:4200/`
 
-## 🏗️ Arquitectura del Proyecto
+## 🏗️ Project Architecture
 
 ```
 src/
 ├── app/
-│   ├── components/
-│   │   ├── core/           # Componentes base (header, sidebar, spaces-tree)
-│   │   ├── pages/          # Páginas principales (home, login, task, etc.)
-│   │   ├── views/          # Vistas de tareas (list, calendar, gantt)
-│   │   ├── modals/         # Modales reutilizables
-│   │   └── shared/         # Componentes compartidos
-│   ├── models/             # Interfaces y modelos de datos
-│   ├── service/
-│   │   ├── core/           # Servicios base (auth, etc.)
-│   │   └── features/       # Servicios por funcionalidad
-│   └── app-routing.module.ts
+│ ├── components/
+│ │ ├── core/ # Core components (header, sidebar, spaces-tree)
+│ │ ├── pages/ # Main pages (home, login, task, etc.)
+│ │ ├── views/ # Task views (list, calendar, gantt)
+│ │ ├── modals/ # Reusable modals
+│ │ └── shared/ # Shared components
+│ ├── models/ # Interfaces and data models
+│ ├── service/
+│ │ ├── core/ # Basic services (auth, etc.)
+│ │ └── features/ # Services by functionality
+│ └── app-routing.module.ts
 ```
 
-## 🎯 Funcionalidades por Módulo
+## 🎯 Functionalities by Module
 
-### 🏢 Gestión de Espacios de Trabajo
-- Creación y edición de workspaces
-- Organización jerárquica de espacios
-- Configuración de permisos por workspace
+### 🏢 Workspace Management
+- Workspace creation and editing
+- Hierarchical organization of workspaces
+- Permission configuration per workspace
 
-### 📁 Administración de Carpetas y Listas
-- Creación de carpetas temáticas
-- Listas personalizables por carpeta
-- Templates de estado configurables
+### 📁 Folder and List Management
+- Creation of themed folders
+- Customizable lists per folder
+- Configurable status templates
 
-### ✅ Gestión de Tareas
-- Creación rápida con formularios intuitivos
-- Edición en línea de propiedades
-- Drag & drop entre estados
-- Filtros avanzados por fecha, prioridad, asignado
-- Búsqueda en tiempo real
+### ✅ Task Management
+- Quick creation with intuitive forms
+- Online property editing
+- Drag & drop between statuses
+- Advanced filters by date, priority, assigned
+- Time search real
 
-### 👥 Gestión de Equipos
-- Creación y administración de equipos
-- Asignación de tareas a miembros
-- Seguimiento de carga de trabajo
+### 👥 Team Management
+- Team creation and administration
+- Task assignment to members
+- Workload tracking
 
-## 🚀 Scripts Disponibles
+## 🚀 Available Scripts
 
 ```bash
-# Desarrollo
-npm start          # Servidor de desarrollo
-npm run watch      # Build en modo watch
+# Development
+npm start # Development server
+npm run watch # Watch mode build
 
-# Producción
-npm run build      # Build para producción
+# Production
+npm run build # Production build
 
 # Testing
-npm test           # Ejecutar tests unitarios
+npm test # Run unit tests
 
 # Angular CLI
-ng generate component nombre-componente
-ng generate service nombre-servicio
+ng generate component component-name
+ng generate service service-name
 ```
 
-## 🔧 Configuración de Desarrollo
+## 🎨 Customization
 
-### Variables de Entorno
-Configurar las variables necesarias para conectar con el backend:
-- API endpoints
-- Configuración de autenticación
-- URLs de servicios externos
+### Themes and Styles
+- Modify CSS variables in `src/styles.scss`
+- Customize Angular Material themes
+- Configure Bootstrap colors
 
-### Estructura de Estados de Tarea
-```typescript
-interface Task {
-  identificador: string;
-  nombre: string;
-  descripcion?: string;
-  estado?: string;           // OPEN, PENDING, BLOCKED, DONE
-  prioridad?: string;        // Low, Medium, High
-  asignadoA?: string;
-  fechaVencimiento?: Date;
-  progreso?: number;         // 0-100
-  duracionHoras?: number;
-  // ... más propiedades
-}
-```
+### State Templates
+- Configure custom states per project
+- Define specific workflows
+- Create reusable templates
 
-## 🎨 Personalización
+## 📄 License
 
-### Temas y Estilos
-- Modificar variables CSS en `src/styles.scss`
-- Personalizar temas de Angular Material
-- Configurar colores de Bootstrap
+This project is under The MIT license. See the `LICENSE` file for more details.
 
-### Templates de Estado
-- Configurar estados personalizados por proyecto
-- Definir flujos de trabajo específicos
-- Crear plantillas reutilizables
+## 👨‍💻 Developed by
 
-## 🤝 Contribución
-
-1. Fork el repositorio
-2. Crear rama para feature (`git checkout -b feature/nueva-funcionalidad`)
-3. Commit los cambios (`git commit -am 'Agregar nueva funcionalidad'`)
-4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
-5. Crear Pull Request
-
-## 📄 Licencia
-
-Este proyecto está bajo la licencia MIT. Ver archivo `LICENSE` para más detalles.
-
-## 👨‍💻 Desarrollado por
-
-**Jsebastian1309** - [GitHub](https://github.com/Jsebastian1309)
+**Jsebastian1309** - [GitHub](https://github.com/JhSebastianDev)
 
 ---
 
-## 📚 Documentación Técnica de Angular
+## 📚 Angular Technical Documentation
 
-Este proyecto fue generado con [Angular CLI](https://github.com/angular/angular-cli) versión 16.2.16.
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
 
-### Comandos de Angular CLI
+### Angular CLI Commands
 
-#### Servidor de Desarrollo
+#### Development Server
 ```bash
 ng serve
 ```
-Navegar a `http://localhost:4200/`. La aplicación se recargará automáticamente si cambias archivos fuente.
+Navigate to `http://localhost:4200/`. The application will automatically reload if you change source files.
 
-#### Generación de Código
+
+#### Code Generation
 ```bash
 ng generate component component-name
 ng generate directive|pipe|service|class|guard|interface|enum|module
@@ -204,19 +177,380 @@ ng generate directive|pipe|service|class|guard|interface|enum|module
 ```bash
 ng build
 ```
-Los artefactos de build se almacenarán en el directorio `dist/`.
+Build artifacts will be stored in the `dist/` directory.
 
-#### Tests Unitarios
-```bash
-ng test
+#### Te# Intelligent Task Manager -Tareo-Suite
+
+It's a complete task and project management system developed in Angular, designed for organizations that need a powerful and flexible tool to manage their work efficiently.
+
+## 🚀 Main Features
+
+### Organizational Hierarchy Structure
+Tareo Suite uses a 5-level organizational architecture that allows for clear and scalable organization:
+
 ```
-Ejecutar tests unitarios via [Karma](https://karma-runner.github.io).
+📋 Workspace
 
-#### Tests End-to-End
-```bash
-ng e2e
+└── 🏢 Space
+
+└── 📁 Folder
+
+└── 📝 List
+
+└── ✅ Task
 ```
-Ejecutar tests e2e vía la plataforma de tu elección. Para usar este comando, primero necesitas agregar un paquete que implemente capacidades de testing e2e.
 
-#### Ayuda Adicional
-Para obtener más ayuda sobre Angular CLI usa `ng help` o revisa la [Angular CLI Overview and Command Reference](https://angular.io/cli).
+### Multiple Management Views
+- **📋 List View**: Traditional task management with columns by status
+- **📅 Calendar View**: Temporal visualization of tasks and deadlines
+- **📊 Gantt View**: Planning and tracking of projects with dependencies
+
+### Advanced Task Management
+- ✅ **Statuses Customizable statuses: Open, In Progress, Locked, Completed
+- 🎯 **Priorities**: Low, Medium, High
+- 👥 **Team Assignment**: Multi-user collaboration
+- 📝 **Comments and detailed descriptions**
+- ⏱️ **Time tracking** with duration in hours
+- 🏷️ **Tags and categorization**
+- 📈 **Visual progress** with percentages
+
+### Collaboration and Teams
+- 👥 **Team management** and member assignment
+- 🔐 **Authentication system** with JWT
+- 👤 **Custom user profiles**
+- 📧 **Inbox** for notifications
+
+## 🛠️ Technologies Used
+
+- **Frontend**: Angular 16.2 + TypeScript
+- **UI/UX**: Angular Material + Bootstrap 5 + Bootstrap Icons
+- **Authentication**: JWT (@auth0/angular-jwt)
+- **Internationalization**: ngx-translate
+- **Calendar**: angular-calendar + date-fns
+- **Gantt**: @worktile/gantt
+- **Visuals**: html2canvas for screenshots
+- **UUID**: Unique identifier generation
+
+## 📦 Installation and Configuration
+
+### Prerequisites
+- Node.js (version 16 or higher)
+- npm or yarn
+- Angular CLI 16.2.16
+
+### Installation
+```bash
+# Clone the repository
+git clone https://github.com/JhSebastianDev/TareoSuite.git
+cd workspaces
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm start
+```
+
+The application will be available at `http://localhost:4200/`
+
+## 🏗️ Project Architecture
+
+```
+src/
+├── app/
+│ ├── components/
+│ │ ├── core/ # Core components (header, sidebar, spaces-tree)
+│ │ ├── pages/ # Main pages (home, login, task, etc.)
+│ │ ├── views/ # Task views (list, calendar, gantt)
+│ │ ├── modals/ # Reusable modals
+│ │ └── shared/ # Shared components
+│ ├── models/ # Interfaces and data models
+│ ├── service/
+│ │ ├── core/ # Basic services (auth, etc.)
+│ │ └── features/ # Services by functionality
+│ └── app-routing.module.ts
+```
+
+## 🎯 Functionalities by Module
+
+### 🏢 Workspace Management
+- Workspace creation and editing
+- Hierarchical organization of workspaces
+- Permission configuration per workspace
+
+### 📁 Folder and List Management
+- Creation of themed folders
+- Customizable lists per folder
+- Configurable status templates
+
+### ✅ Task Management
+- Quick creation with intuitive forms
+- Online property editing
+- Drag & drop between statuses
+- Advanced filters by date, priority, assigned
+- Time search real
+
+### 👥 Team Management
+- Team creation and administration
+- Task assignment to members
+- Workload tracking
+
+## 🚀 Available Scripts
+
+```bash
+# Development
+npm start # Development server
+npm run watch # Watch mode build
+
+# Production
+npm run build # Production build
+
+# Testing
+npm test # Run unit tests
+
+# Angular CLI
+ng generate component component-name
+ng generate service service-name
+```
+
+## 🎨 Customization
+
+### Themes and Styles
+- Modify CSS variables in `src/styles.scss`
+- Customize Angular Material themes
+- Configure Bootstrap colors
+
+### State Templates
+- Configure custom states per project
+- Define specific workflows
+- Create reusable templates
+
+## 📄 License
+
+This project is under The MIT license. See the `LICENSE` file for more details.
+
+## 👨‍💻 Developed by
+
+**Jsebastian1309** - [GitHub](https://github.com/JhSebastianDev)
+
+---
+
+## 📚 Angular Technical Documentation
+
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
+
+### Angular CLI Commands
+
+#### Development Server
+```bash
+ng serve
+```
+Navigate to `http://localhost:4200/`. The application will automatically reload if you change source files.
+
+
+#### Code Generation
+```bash
+ng generate component component-name
+ng generate directive|pipe|service|class|guard|interface|enum|module
+```
+
+#### Build
+```bash
+ng build
+```
+Build artifacts will be stored in the `dist/` directory.
+
+#### Te# Intelligent Task Manager -Tareo-Suite
+
+It's a complete task and project management system developed in Angular, designed for organizations that need a powerful and flexible tool to manage their work efficiently.
+
+## 🚀 Main Features
+
+### Organizational Hierarchy Structure
+Tareo Suite uses a 5-level organizational architecture that allows for clear and scalable organization:
+
+```
+📋 Workspace
+
+└── 🏢 Space
+
+└── 📁 Folder
+
+└── 📝 List
+
+└── ✅ Task
+```
+
+### Multiple Management Views
+- **📋 List View**: Traditional task management with columns by status
+- **📅 Calendar View**: Temporal visualization of tasks and deadlines
+- **📊 Gantt View**: Planning and tracking of projects with dependencies
+
+### Advanced Task Management
+- ✅ **Statuses Customizable statuses: Open, In Progress, Locked, Completed
+- 🎯 **Priorities**: Low, Medium, High
+- 👥 **Team Assignment**: Multi-user collaboration
+- 📝 **Comments and detailed descriptions**
+- ⏱️ **Time tracking** with duration in hours
+- 🏷️ **Tags and categorization**
+- 📈 **Visual progress** with percentages
+
+### Collaboration and Teams
+- 👥 **Team management** and member assignment
+- 🔐 **Authentication system** with JWT
+- 👤 **Custom user profiles**
+- 📧 **Inbox** for notifications
+
+## 🛠️ Technologies Used
+
+- **Frontend**: Angular 16.2 + TypeScript
+- **UI/UX**: Angular Material + Bootstrap 5 + Bootstrap Icons
+- **Authentication**: JWT (@auth0/angular-jwt)
+- **Internationalization**: ngx-translate
+- **Calendar**: angular-calendar + date-fns
+- **Gantt**: @worktile/gantt
+- **Visuals**: html2canvas for screenshots
+- **UUID**: Unique identifier generation
+
+## 📦 Installation and Configuration
+
+### Prerequisites
+- Node.js (version 16 or higher)
+- npm or yarn
+- Angular CLI 16.2.16
+
+### Installation
+```bash
+# Clone the repository
+git clone https://github.com/JhSebastianDev/TareoSuite.git
+cd workspaces
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm start
+```
+
+The application will be available at `http://localhost:4200/`
+
+## 🏗️ Project Architecture
+
+```
+src/
+├── app/
+│ ├── components/
+│ │ ├── core/ # Core components (header, sidebar, spaces-tree)
+│ │ ├── pages/ # Main pages (home, login, task, etc.)
+│ │ ├── views/ # Task views (list, calendar, gantt)
+│ │ ├── modals/ # Reusable modals
+│ │ └── shared/ # Shared components
+│ ├── models/ # Interfaces and data models
+│ ├── service/
+│ │ ├── core/ # Basic services (auth, etc.)
+│ │ └── features/ # Services by functionality
+│ └── app-routing.module.ts
+```
+
+## 🎯 Functionalities by Module
+
+### 🏢 Workspace Management
+- Workspace creation and editing
+- Hierarchical organization of workspaces
+- Permission configuration per workspace
+
+### 📁 Folder and List Management
+- Creation of themed folders
+- Customizable lists per folder
+- Configurable status templates
+
+### ✅ Task Management
+- Quick creation with intuitive forms
+- Online property editing
+- Drag & drop between statuses
+- Advanced filters by date, priority, assigned
+- Time search real
+
+### 👥 Team Management
+- Team creation and administration
+- Task assignment to members
+- Workload tracking
+
+## 🚀 Available Scripts
+
+```bash
+# Development
+npm start # Development server
+npm run watch # Watch mode build
+
+# Production
+npm run build # Production build
+
+# Testing
+npm test # Run unit tests
+
+# Angular CLI
+ng generate component component-name
+ng generate service service-name
+```
+
+## 🎨 Customization
+
+### Themes and Styles
+- Modify CSS variables in `src/styles.scss`
+- Customize Angular Material themes
+- Configure Bootstrap colors
+
+### State Templates
+- Configure custom states per project
+- Define specific workflows
+- Create reusable templates
+
+## 📄 License
+
+This project is under The MIT license. See the `LICENSE` file for more details.
+
+## 👨‍💻 Developed by
+
+**Jsebastian1309** - [GitHub](https://github.com/JhSebastianDev)
+
+---
+
+## 📚 Angular Technical Documentation
+
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
+
+### Angular CLI Commands
+
+#### Development Server
+```bash
+ng serve
+```
+Navigate to `http://localhost:4200/`. The application will automatically reload if you change source files.
+
+
+#### Code Generation
+```bash
+ng generate component component-name
+ng generate directive|pipe|service|class|guard|interface|enum|module
+```
+
+#### Build
+```bash
+ng build
+```
+Build artifacts will be stored in the `dist/` directory.
+
+#### Unit Tests
+```bash
+`ng test`
+```
+Run unit tests via Karma (https://karma-runner.github.io).
+
+### End-to-End Tests
+```bash
+```
+Run end-to-end (e2e) tests via your platform of choice. To use this command, you first need to add a package that implements e2e testing capabilities.
+
+#### Additional Help
+For more help with the Angular CLI, use `ng help` or review the Angular CLI Overview and Command Reference (https://angular.io/cli).
